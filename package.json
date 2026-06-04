@@ -1,0 +1,24 @@
+{
+  "name": "slack_bot",
+  "version": "0.1.0",
+  "description": "",
+  "homepage": "https://github.com/dido739/slack_bot#readme",
+  "bugs": {
+    "url": "https://github.com/dido739/slack_bot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dido739/slack_bot.git"
+  },
+  "license": "MIT",
+  "author": "Deyan Gigov",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@slack/bolt": "^4.7.3",
+    "dotenv": "^17.4.2"
+  }
+}
